@@ -1,0 +1,8 @@
+name: "social_video_from_photos"
+title: "Social Video from Photos or a Reference"
+description: "Turn the user's photos, short clips or reference video into a short social video with real motion, music and captions, and use it whenever they ask to edit photos into a fun, cool or postable clip or recreate the effect of a reference clip."
+category: "Media"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

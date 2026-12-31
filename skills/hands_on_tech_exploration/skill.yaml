@@ -1,0 +1,8 @@
+name: "hands_on_tech_exploration"
+title: "Hands-on Tech Exploration"
+description: "Learn and evaluate a new tool, library or open source project with the user through a visible hands-on experiment, and use it whenever they want to try, understand or decide whether to adopt one, including how it would be integrated and used afterwards."
+category: "Learning and customization"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

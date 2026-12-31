@@ -1,0 +1,5 @@
+name: "context_hygiene"
+title: "Context Hygiene"
+description: "Keep long or mixed conversations light and reliable by routing topics to focused chats, landing conclusions in durable records, shrinking large inputs before reading them, and resetting before context bloat hurts quality."
+category: "Work and knowledge"
+include_in_prompt: true

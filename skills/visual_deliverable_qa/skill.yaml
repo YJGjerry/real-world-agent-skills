@@ -1,0 +1,8 @@
+name: "visual_deliverable_qa"
+title: "Visual Deliverable QA"
+description: "Check an interactive page, Space, dashboard or 3D scene against the user's requirements before delivery, and use it whenever building or revising anything the user will look at or manipulate on phone or desktop."
+category: "Creation"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active

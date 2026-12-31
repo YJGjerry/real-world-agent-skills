@@ -1,0 +1,8 @@
+name: "ai_team_coordination"
+title: "AI Team Coordination"
+description: "Coordinate the user's external AI team members end to end, from choosing who does the work to verifying, archiving and reporting the result, whenever a task is delegated or shared across members, the user works with a member directly and the record must stay current, members review something together, or a step is one Muse cannot reach or do itself."
+category: "Work and knowledge"
+include_in_prompt: true
+skill_improvement:
+  managed: true
+  status: active
